@@ -27,15 +27,15 @@ Currently, I'm open to full-time opportunities in any fields of Software Develop
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [xChickens/SULTAN17](https://github.com/xChickens/SULTAN17)<br>
-2. ⬆️ Pushed undefined commit(s) to [xChickens/SULTAN17](https://github.com/xChickens/SULTAN17)<br>
-3. ⬆️ Pushed undefined commit(s) to [xChickens/revanced-magisk-module](https://github.com/xChickens/revanced-magisk-module)<br>
-4. ⬆️ Pushed undefined commit(s) to [xChickens/SULTAN17](https://github.com/xChickens/SULTAN17)<br>
-5. ⬆️ Pushed undefined commit(s) to [xChickens/revanced-magisk-module](https://github.com/xChickens/revanced-magisk-module)<br>
+1. ⬆️ Pushed undefined commit(s) to [xChickens/revanced-magisk-module](https://github.com/xChickens/revanced-magisk-module)<br>
+2. ⬆️ Pushed undefined commit(s) to [xChickens/android_kernel_google_tensynos](https://github.com/xChickens/android_kernel_google_tensynos)<br>
+3. ⬆️ Pushed undefined commit(s) to [xChickens/android_kernel_google_tensynos](https://github.com/xChickens/android_kernel_google_tensynos)<br>
+4. ⬆️ Pushed undefined commit(s) to [xChickens/gscripts](https://github.com/xChickens/gscripts)<br>
+5. ⬆️ Pushed undefined commit(s) to [xChickens/android_kernel_google_tensynos](https://github.com/xChickens/android_kernel_google_tensynos)<br>
 <!--RECENT_ACTIVITY:end-->
   
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, October 31st, 2026, 6:51:29 PM
+Last Updated: Tuesday, December 1st, 2026, 4:37:00 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
